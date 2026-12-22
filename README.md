@@ -13,6 +13,7 @@ python -m sdftool list anim01.sdf
 python -m sdftool extract anim01.sdf -o out_anim
 python -m sdftool analyze anim01.sdf -o anim01.json
 ```
+(replace anim01.sdf with any .sdf file, out_anim with your desired folder name and anim01.json with the json name you want)
 
 - `list`: shows the files inside
 - `extract`: saves them to a folder. Be careful it overwrites
