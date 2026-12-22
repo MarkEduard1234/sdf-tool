@@ -20,5 +20,7 @@ python -m sdftool analyze anim01.sdf -o anim01.json
 
 Linux/macOS: use `python3`. Windows: if `python` fails, use `py`.
 
+<img width="183" height="58" alt="Screenshot 2026-12-22 124208 (1)" src="https://github.com/user-attachments/assets/f4b21705-6294-469a-afc6-76049deaa0a6" />
+
 #### Game Details
 Metal Combat is an interesting game, where you fight clankers in a junkyard. It was released December 26 2006 and was a pretty big fail, but I like it, especially its music.
