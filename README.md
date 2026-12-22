@@ -24,3 +24,5 @@ Linux/macOS: use `python3`. Windows: if `python` fails, use `py`.
 
 #### Game Details
 Metal Combat is an interesting game, where you fight clankers in a junkyard. It was released December 26 2006 and was a pretty big fail, but I like it, especially its music.
+
+Also, the maiden models are severely unoptimized, 200k vertices in 2006 is insane. There's also no LODs, which I guess isn't bad, but with this polygon and vert count it is.
