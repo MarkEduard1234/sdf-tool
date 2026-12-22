@@ -1,6 +1,6 @@
 # sdf-tool
 Extracting, inspecting and whatnot has never been easier for the SubaZ game engine (2006, used on Metal Combat, made by Solar Studios
-*Made in Python*
+*Made with Claude Sonnet 5.6 low effort*
 
 ## How to run
 1. You need Python 3
@@ -26,3 +26,5 @@ Linux/macOS: use `python3`. Windows: if `python` fails, use `py`.
 Metal Combat is an interesting game, where you fight clankers in a junkyard. It was released December 26 2006 and was a pretty big fail, but I like it, especially its music.
 
 Also, the maiden models are severely unoptimized, 200k vertices in 2006 is insane. There's also no LODs, which I guess isn't bad, but with this polygon and vert count it is.
+
+The 3D models are .x they include armatures. The textures are .ppm, I've attached a file converter that converts .ppm so you don't have to go searching for file converters online.
