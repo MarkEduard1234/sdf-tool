@@ -34,6 +34,8 @@ The 3D models are .x they include armatures. The textures are .ppm, I've attache
 
 The engine is the .exe itself, which is ALSO a level editor and debugger for the game, really cool ain't it?
 
+***For low FPS, disable progressive meshes in the Render tab in the level editor, and it'll jump from 20fps to 100 in my experience***
+
 ***************************************************
 
 
