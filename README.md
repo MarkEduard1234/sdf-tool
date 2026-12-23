@@ -30,7 +30,9 @@ Also, the maiden models are severely unoptimized, 200k vertices in 2006 is insan
 
 The 3D models are .x they include armatures. The textures are .ppm, I've attached a file converter that converts .ppm so you don't have to go searching for file converters online.
 
+.sbz is kinda weird because it's just references, but it actually is importable on the level editor and I have no idea what it changes.
 
+The engine is the .exe itself, which is ALSO a level editor and debugger for the game, really cool ain't it?
 
 ***************************************************
 
