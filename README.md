@@ -37,7 +37,7 @@ The engine is the .exe itself, which is ALSO a level editor and debugger for the
 ***For low FPS, disable progressive meshes in the Render tab in the level editor, and it'll jump from 20fps to 100 in my experience***
 
 ***************************************************
-
+file info
 
 |  Type  |    A–M    |    N–Z    | Other (digits etc.) |
 |--------|-----------|-----------|---------------------|
@@ -49,3 +49,26 @@ The engine is the .exe itself, which is ALSO a level editor and debugger for the
 | `.jpg` | texture07 | texture08 |       texture07     |
 | `.pic` | texture09 | texture10 |      texture09      |
 | `.dat` |  setting  |  setting  |       setting       |
+
+***************************************************
+
+keybinds info (B means button + and - means up/down or left/right idk)
+
+|    Move   |   Input   |
+|-----------|-----------|
+| highpunch | +Move, B1 |
+| lowpunch | −Move, B1 |
+| midattack | +Turn, B1 |
+| high block | +Move, B2 |
+| lowblock | −Move, B2 |
+| midblock | −Turn, B2 |
+| highkick | +Move, B3 |
+| lowkick | −Move, B3 |
+| midkick | +Turn, B3 |
+| Bigkick | −Turn, B3 |
+| jumpflip+ / − | +Turn / −Turn, B4 |
+| midattack2 | B1 + B3 |
+| Bigkick2 | B3 + B7 |
+| bigattack1 | +Move, B7 |
+| bigattack3 | −Move, B7 |
+| BigPunch, bigattack | +Turn, B7 |
