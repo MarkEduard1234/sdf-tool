@@ -29,3 +29,19 @@ Metal Combat is an interesting game, where you fight clankers in a junkyard. It 
 Also, the maiden models are severely unoptimized, 200k vertices in 2006 is insane. There's also no LODs, which I guess isn't bad, but with this polygon and vert count it is.
 
 The 3D models are .x they include armatures. The textures are .ppm, I've attached a file converter that converts .ppm so you don't have to go searching for file converters online.
+
+
+
+
+
+
+|  Type  |    A–M    |    N–Z    | Other (digits etc.) |
+|--------|-----------|-----------|---------------------|
+|  `.x`  |   anim02  |   anim03  |        anim01       |
+| `.sbz` |  scene01  |  scene02  |       scene01       |
+| `.dds` | texture01 | texture02 |      texture01      |
+| `.bmp` | texture03 | texture04 |      texture03      |
+| `.ppm` | texture05 | texture06 |      texture05      |
+| `.jpg` | texture07 | texture08 |       texture07     |
+| `.pic` | texture09 | texture10 |      texture09      |
+| `.dat` |  setting  |  setting  |       setting       |
